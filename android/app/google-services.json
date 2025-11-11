@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "656120693959",
+    "project_id": "whisp-8c910",
+    "storage_bucket": "whisp-8c910.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:656120693959:android:deafea6d5447b5cd396ae2",
+        "android_client_info": {
+          "package_name": "com.example.whisp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBhItcWKYArLCij_LmzyRAETdbFwRQCTNM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
